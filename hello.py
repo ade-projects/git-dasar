@@ -1,0 +1,1 @@
+print("Halo Dunia\nSaya sedang belajar git")
